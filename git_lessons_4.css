@@ -1,0 +1,691 @@
+.han-wrap {
+  background: #f2f0eb;
+  width: 100%;
+  min-height: 746px;
+  position: relative;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+.han-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.han-logo {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0a0a0a;
+  letter-spacing: 2px;
+}
+
+.han-lang {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #333;
+  border: 1px solid #ddd;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.han-flag {
+  width: 20px;
+  height: 14px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.han-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px 40px;
+  position: relative;
+}
+
+.han-left {
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  z-index: 2;
+}
+
+.han-title {
+  font-size: 46px;
+  font-weight: 800;
+  color: #1a1a1a;
+  line-height: 1.2;
+}
+
+.han-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 20px 20px;
+  gap: 16px;
+  max-width: 460px;
+  border: 2px solid #3d6bff;
+}
+
+.han-card-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.han-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.han-card-text {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.5;
+  max-width: 200px;
+}
+
+.han-card-bottom {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.han-price {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.han-card-btn {
+  padding: 8px 16px;
+  background: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a1a2e;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.han-card-img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.han-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.han-work-btn {
+  padding: 12px 24px;
+  background: #f2f0eb;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.han-phone-btn {
+  width: 44px;
+  height: 44px;
+  background: #2ecc71;
+  border: none;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.han-phone-icon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.han-right {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  z-index: 1;
+}
+
+.han-person {
+  height: 620px;
+  object-fit: contain;
+  display: block;
+}
+
+.han-wrap::before {
+  content: '';
+  position: absolute;
+  right: 160px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 300px;
+  height: 300px;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60'%3E%3Cpolyline points='10,50 50,10 90,50' fill='none' stroke='%23d4c9b0' stroke-width='8'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60'%3E%3Cpolyline points='10,50 50,10 90,50' fill='none' stroke='%23d4c9b0' stroke-width='8'/%3E%3C/svg%3E");
+  background-size: 200px, 160px;
+  background-position: center top, center bottom;
+  background-repeat: no-repeat;
+  opacity: 0.6;
+  z-index: 0;
+}
+.banner-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1e2535;
+  border-radius: 16px;
+  padding: 40px 50px;
+  overflow: hidden;
+  position: relative;
+  min-height: 180px;
+}
+
+.banner-wrap::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60%;
+  background: radial-gradient(ellipse at 30% 100%, #2a3a5c 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.banner-left {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 1;
+}
+
+.banner-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+}
+
+.banner-tags {
+  display: flex;
+  gap: 10px;
+}
+
+.banner-tag {
+  padding: 8px 16px;
+  background: #2e3a50;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+.banner-right {
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.banner-img {
+  height: 160px;
+  object-fit: contain;
+  display: block;
+}
+.jobs-wrap,
+.comp-wrap {
+  padding: 40px 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.jobs-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.job-card {
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #fff;
+}
+
+.job-card-active {
+  border: 2px solid #3d6bff;
+}
+
+.job-date {
+  font-size: 12px;
+  color: #888;
+}
+
+.job-salary {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.job-name {
+  font-size: 14px;
+  color: #1a1a1a;
+}
+
+.job-company {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.job-btns {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.job-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.job-btn-fill {
+  background: #c8a96e;
+  color: #fff;
+  border: none;
+}
+
+.job-btn-outline {
+  background: #fff;
+  color: #1a1a1a;
+  border: 1px solid #ddd;
+}
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.cat-card {
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  padding: 14px 16px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cat-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.cat-salary {
+  font-size: 13px;
+  color: #888;
+}
+
+.cat-link {
+  font-size: 13px;
+  color: #2ecc71;
+  text-decoration: none;
+}
+
+.comp-wrap {
+  margin-top: 40px;
+}
+
+.comp-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.comp-card {
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  padding: 16px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.comp-meta {
+  font-size: 12px;
+  color: #888;
+}
+
+.comp-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.comp-logo {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.comp-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a1a;
+  flex: 1;
+}
+
+.comp-salary {
+  font-size: 13px;
+  color: #888;
+}
+
+.comp-btn {
+  width: 100%;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+/* PHONE BAR */
+.phone-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 30px;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  margin: 20px 40px;
+  flex-wrap: wrap;
+}
+
+.phone-bar-text {
+  font-size: 15px;
+  font-weight: 500;
+  color: #1a1a1a;
+  flex: 1;
+  min-width: 200px;
+}
+
+.phone-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  padding: 10px 14px;
+  min-width: 200px;
+}
+
+.phone-input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #888;
+  width: 100%;
+  background: none;
+}
+
+.phone-or {
+  font-size: 14px;
+  color: #888;
+  white-space: nowrap;
+}
+
+.phone-call-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: #1a1a2e;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.2s;
+}
+
+.phone-call-btn:hover {
+  opacity: 0.85;
+}
+
+/* STEPS BAR */
+.steps-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 30px;
+  margin: 0 40px 20px;
+  border: 1px solid #3d6bff;
+  border-radius: 8px;
+  background: #fff;
+  flex-wrap: wrap;
+}
+
+.step-item {
+  font-size: 13px;
+  color: #555;
+  flex: 1;
+  min-width: 120px;
+}
+
+.step-divider {
+  font-size: 16px;
+  color: #bbb;
+}
+
+/* HOT VACANCY */
+.hot-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1e2535;
+  border-radius: 14px;
+  margin: 0 40px 30px;
+  padding: 30px 40px;
+  overflow: hidden;
+  position: relative;
+  gap: 20px;
+}
+
+.hot-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 1;
+}
+
+.hot-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #fff;
+}
+
+.hot-pos {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.hot-salary {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.hot-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px 28px;
+  z-index: 1;
+}
+
+.hot-number {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1a1a2e;
+  line-height: 1;
+}
+
+.hot-free {
+  font-size: 12px;
+  color: #888;
+  margin-top: 4px;
+  text-align: center;
+}
+
+.hot-right {
+  z-index: 1;
+}
+
+.hot-img {
+  height: 120px;
+  object-fit: contain;
+  display: block;
+  opacity: 0.6;
+}
+@media (max-width: 500px) {
+
+  /* PHONE BAR */
+  .phone-bar {
+    margin: 12px 16px;
+    padding: 14px 16px;
+    gap: 10px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .phone-bar-text {
+    font-size: 14px;
+    min-width: unset;
+  }
+
+  .phone-input-wrap {
+    min-width: unset;
+    width: 100%;
+  }
+
+  .phone-or {
+    text-align: center;
+  }
+
+  .phone-call-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 12px;
+  }
+
+  /* STEPS BAR */
+  .steps-bar {
+    margin: 0 16px 12px;
+    padding: 12px 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .step-divider {
+    display: none;
+  }
+
+  .step-item {
+    font-size: 12px;
+    min-width: unset;
+  }
+
+  /* HOT VACANCY */
+  .hot-wrap {
+    margin: 0 16px 20px;
+    padding: 24px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .hot-title {
+    font-size: 24px;
+  }
+
+  .hot-pos {
+    font-size: 13px;
+  }
+
+  .hot-salary {
+    font-size: 15px;
+  }
+
+  .hot-center {
+    width: 100%;
+    padding: 14px 20px;
+  }
+
+  .hot-number {
+    font-size: 28px;
+  }
+
+  .hot-right {
+    display: none;
+  }
+}
